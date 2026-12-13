@@ -32,7 +32,7 @@
     "aws-sdk": "^2.900.0",
     "axios": "^0.21.1",
     "simple-git": "^2.38.0",
-    "unzipper": "^0.10.11"
+    "unzipper": "^0.12.0"
   },
   "devDependencies": {
     "@types/jest": "^27.0.2",
